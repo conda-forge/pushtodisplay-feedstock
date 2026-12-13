@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.19"
+  version: "0.1.20"
 
 package:
   name: pushtodisplay
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/pushtodisplay/-/pushtodisplay-${{ version }}.tgz
-  sha256: 18ee690119028dc19f340b6887845aae889f4df4f44bf7d413cb654225a52545
+  sha256: f5cba7448a6c794e15b86c216c63ea294d535d1400214802eb5128ecd7a851c8
 
 build:
   number: 0
